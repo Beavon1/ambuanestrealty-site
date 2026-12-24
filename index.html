@@ -16,27 +16,40 @@
   </script>
   <style>
     body { font-family: system-ui, -apple-system, sans-serif; line-height: 1.6; max-width: 760px; margin: 32px auto; padding: 0 16px; color: #0f172a; }
-    header { border-bottom: 2px solid #0f766e; padding-bottom: 16px; margin-bottom: 24px; }
+    header { border-bottom: 2px solid #0f766e; padding-bottom: 16px; margin-bottom: 20px; }
     h1 { color: #0f766e; margin: 0 0 6px; }
-    .card { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 10px; padding: 20px; margin-bottom: 18px; }
-    a { color: #0f766e; font-weight: 600; text-decoration: none; }
-    .portal-cta { margin-top: 14px; }
-    .portal-cta a {
+    .portal-banner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      background: #f0fdfa;
+      border: 1.5px solid #0f766e;
+      border-radius: 12px;
+      padding: 16px 20px;
+      margin-bottom: 20px;
+    }
+    .portal-copy strong { display: block; font-size: 1.05rem; color: #0f172a; }
+    .portal-copy span { font-size: 0.92rem; color: #334155; }
+    .portal-btn {
       display: inline-flex;
       flex-direction: column;
       align-items: center;
-      line-height: 1.15;
-      text-align: center;
+      justify-content: center;
       background: #0f766e;
       color: #ffffff;
-      padding: 10px 20px;
+      padding: 10px 22px;
       border-radius: 8px;
+      font-weight: 700;
+      text-decoration: none;
+      line-height: 1.15;
+      box-shadow: 0 4px 10px rgba(15, 118, 110, 0.22);
     }
-    .portal-cta .portal-sub {
-      font-size: 0.78rem;
-      font-weight: 500;
-      opacity: 0.92;
-    }
+    .portal-btn:hover { background: #115e59; }
+    .portal-btn small { font-size: 0.72rem; font-weight: 500; opacity: 0.9; text-transform: uppercase; letter-spacing: 0.06em; }
+    .card { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 10px; padding: 20px; margin-bottom: 18px; }
+    a { color: #0f766e; font-weight: 600; text-decoration: none; }
     footer { margin-top: 32px; font-size: 0.9rem; color: #64748b; }
   </style>
 </head>
@@ -45,6 +58,18 @@
     <h1>Ambua Nest Realty</h1>
     <p>Property Scouting, Rental Management &amp; Digital Tenant Portal - Eldoret, Kenya</p>
   </header>
+
+  <section class="portal-banner" aria-label="Portal access">
+    <div class="portal-copy">
+      <strong>Rent Management Portal</strong>
+      <span>Agency, landlord, caretaker &amp; tenant sign-in</span>
+    </div>
+    <a class="portal-btn" href="https://portal.ambuanestrealty.co.ke" rel="noopener">
+      <span>Portal</span>
+      <small>Login</small>
+    </a>
+  </section>
+
   <div class="card">
     <h2>About Us</h2>
     <p>Ambua Nest Realty provides verified house hunting, tenant placement, and automated rent management across Eldoret.</p>
@@ -54,12 +79,6 @@
   <div class="card">
     <h2>App Legal &amp; Support Links</h2>
     <p><a href="/privacy-policy.html">Privacy Policy</a> &nbsp;|&nbsp; <a href="/account-deletion.html">Account Deletion</a></p>
-    <p class="portal-cta">
-      <a href="https://portal.ambuanestrealty.co.ke" rel="noopener">
-        <span>Portal</span>
-        <span class="portal-sub">Login</span>
-      </a>
-    </p>
   </div>
   <footer>&copy; 2026 Ambua Nest Realty. All rights reserved.</footer>
 </body>
