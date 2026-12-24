@@ -21,7 +21,22 @@
     .card { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 10px; padding: 20px; margin-bottom: 18px; }
     a { color: #0f766e; font-weight: 600; text-decoration: none; }
     .portal-cta { margin-top: 14px; }
-    .portal-cta a { display: inline-block; background: #0f766e; color: #ffffff; padding: 10px 16px; border-radius: 8px; }
+    .portal-cta a {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      line-height: 1.15;
+      text-align: center;
+      background: #0f766e;
+      color: #ffffff;
+      padding: 10px 20px;
+      border-radius: 8px;
+    }
+    .portal-cta .portal-sub {
+      font-size: 0.78rem;
+      font-weight: 500;
+      opacity: 0.92;
+    }
     footer { margin-top: 32px; font-size: 0.9rem; color: #64748b; }
   </style>
 </head>
@@ -40,7 +55,10 @@
     <h2>App Legal &amp; Support Links</h2>
     <p><a href="/privacy-policy.html">Privacy Policy</a> &nbsp;|&nbsp; <a href="/account-deletion.html">Account Deletion</a></p>
     <p class="portal-cta">
-      <a href="https://portal.ambuanestrealty.co.ke" rel="noopener">Portal Login</a>
+      <a href="https://portal.ambuanestrealty.co.ke" rel="noopener">
+        <span>Portal</span>
+        <span class="portal-sub">Login</span>
+      </a>
     </p>
   </div>
   <footer>&copy; 2026 Ambua Nest Realty. All rights reserved.</footer>
