@@ -4,6 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Ambua Nest Realty — Rentals, Property Scouting &amp; Management in Eldoret</title>
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <meta name="theme-color" content="#0f766e" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -59,6 +61,10 @@
     .card { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 10px; padding: 20px; margin-bottom: 18px; }
     a { color: #0f766e; font-weight: 600; text-decoration: none; }
     footer { margin-top: 32px; font-size: 0.9rem; color: #64748b; }
+    .houses-banner { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin: 16px 0; padding: 18px 20px; border-radius: 16px; background: linear-gradient(135deg, #0f172a, #0f766e); color: #fff; }
+    .houses-banner strong { display: block; font-size: 1.1rem; }
+    .houses-banner span { font-size: 0.9rem; opacity: 0.85; }
+    .houses-btn { flex-shrink: 0; background: #fff; color: #0f766e; border-radius: 999px; padding: 12px 20px; font-weight: 700; text-decoration: none; }
   </style>
 </head>
 <body>
@@ -69,6 +75,14 @@
       <p>Property Scouting, Rental Management &amp; Digital Tenant Portal - Eldoret, Kenya</p>
     </div>
   </header>
+
+  <section class="houses-banner" aria-label="Eldoret video house hunting">
+    <div>
+      <strong>🎥 Watch Eldoret houses to rent</strong>
+      <span>Verified agents · bedsitters, 1BR, 2BR &amp; shops · call or WhatsApp straight from the video</span>
+    </div>
+    <a class="houses-btn" href="/houses">Browse houses</a>
+  </section>
 
   <section class="portal-banner" aria-label="Portal access">
     <div class="portal-copy">
